@@ -2,7 +2,7 @@
   "version": 1,
   "timezone": "UTC",
   "symbol": "BTCUSDT",
-  "updatedAt": "2026-11-08T13:37:16.658Z",
+  "updatedAt": "2026-12-08T18:46:15.152Z",
   "rows": [
     {
       "monthKey": "2010-08",
@@ -1366,6 +1366,13 @@
       "monthKey": "2026-10",
       "open": 83623.59,
       "close": 77582.02,
+      "source": "binance-public-data",
+      "isClosed": true
+    },
+    {
+      "monthKey": "2026-11",
+      "open": 77582.02,
+      "close": 59612.76,
       "source": "binance-public-data",
       "isClosed": true
     }
